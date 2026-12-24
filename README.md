@@ -76,7 +76,12 @@ AlgoDat/
 │   ├── README.md              <- How to run & what is tested
 │   └── MainDemo.java
 └── docs/
-    └── TechnicalReport.md     <- Technical report & complexity analysis
+    ├── TechnicalReport.md     <- Technical report & complexity analysis
+    └── MIMSE/
+        ├── README.md          <- MIMSE 2026 attendance report & summary
+        ├── Bukti Kehadiran.png
+        ├── MIMSE notes 1.pdf
+        └── MIMSE notes 2.pdf
 ```
 
 Each folder contains its own `README.md` with details on files, design, public API, Big-O complexity, and usage notes.
