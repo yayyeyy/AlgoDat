@@ -106,3 +106,6 @@ All modules are verified through `demo/MainDemo.java`, which runs tests for:
 
 ## Technical Report
 For the full technical report and complexity summary, see [`docs/TechnicalReport.md`](docs/TechnicalReport.md).
+
+## MIMSE Report
+- [My MIMSE 2026 Report](docs/MIMSE/README.md)
