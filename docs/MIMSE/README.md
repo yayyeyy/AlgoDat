@@ -7,8 +7,6 @@
 ## Dokumentasi Kegiatan
 ![Bukti Kehadiran MIMSE 2026](Bukti%20Kehadiran.png)
 
-*(Catatan: Jika format gambar kamu `.jpg`, ganti `.png` di atas menjadi `.jpg`)*
-
 ## File Catatan / Transkrip Lengkap
 - [MIMSE notes 1 (PDF)](MIMSE%20notes%201.pdf)
 - [MIMSE notes 2 (PDF)](MIMSE%20notes%202.pdf)
