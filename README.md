@@ -77,30 +77,32 @@ AlgoDat/
 │   └── MainDemo.java
 └── docs/
     └── TechnicalReport.md     <- Technical report & complexity analysis
+```
 
-Each folder contains its own README.md with details on files, design, public API, Big-O complexity, and usage notes.
+Each folder contains its own `README.md` with details on files, design, public API, Big-O complexity, and usage notes.
 
-Design and ADT
-ADT Interfaces (core): ListADT, StackADT, and QueueADT define clear contracts implemented by array, linkedlist, stack, and queue.
-Simple & Readable: Written cleanly so every operation is easy to trace, understand, and explain.
-Zero External Dependencies: Uses standard Java (JDK 8+) only.
-Build and Run
+## Design and ADT
+- **ADT Interfaces (`core`)**: `ListADT`, `StackADT`, and `QueueADT` define clear contracts implemented by `array`, `linkedlist`, `stack`, and `queue`.
+- **Simple & Readable**: Written cleanly so every operation is easy to trace, understand, and explain.
+- **Zero External Dependencies**: Uses standard Java (JDK 8+) only.
 
-Make sure Java (JDK) is installed. From the root AlgoDat/ folder:
+## Build and Run
+Make sure Java (JDK) is installed. From the root `AlgoDat/` folder:
 
+```powershell
 javac demo/MainDemo.java
 java demo.MainDemo
-Testing and Evaluation
+```
 
-All modules are verified through demo/MainDemo.java, which runs tests for:
+## Testing and Evaluation
+All modules are verified through `demo/MainDemo.java`, which runs tests for:
+- `SimpleArrayList` & `SinglyLinkedList`: `add`, `remove`, `display`
+- `CustomStack` & `InfixToPostfix`: converting `A+B*C` to `ABC*+`
+- `CustomQueue`: `enqueue`, `dequeue`, `display`
+- `SortAlgorithms`: `quickSort` on an unsorted score array
+- `SearchAlgorithms`: `linearSearch` (unsorted) and `binarySearch` (sorted)
+- `BinarySearchTree`: `insert`, `inorder`, `preorder`, `postorder`, `search`
+- `SimpleGraph`: `addEdge`, `display`, `bfs`, `dfs`
 
-SimpleArrayList & SinglyLinkedList: add, remove, display
-CustomStack & InfixToPostfix: converting A+B*C to ABC*+
-CustomQueue: enqueue, dequeue, display
-SortAlgorithms: quickSort on an unsorted score array
-SearchAlgorithms: linearSearch (unsorted) and binarySearch (sorted)
-BinarySearchTree: insert, inorder, preorder, postorder, search
-SimpleGraph: addEdge, display, bfs, dfs
-Technical Report
-
-For the full technical report and complexity summary, see docs/TechnicalReport.md.
+## Technical Report
+For the full technical report and complexity summary, see [`docs/TechnicalReport.md`](docs/TechnicalReport.md).
